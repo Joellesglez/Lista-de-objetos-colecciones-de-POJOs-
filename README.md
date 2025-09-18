@@ -1,12 +1,16 @@
-Ejercicio 3 – Lista de objetos (colecciones de POJOs)
-Descripción
+#   Lista de objetos (colecciones de POJOs)
+#  Descripción
 Proyecto Java (Java 17 + Maven) que muestra cómo serializar y deserializar una colección de objetos en JSON usando Gson. Se crea una lista de objetos Persona, se guarda en un archivo personas.json y luego se lee para mostrar cada persona en consola.
-Requisitos
+
+
+#  Requisitos
 Java 17 o superior
 Maven 3 o superior
 Conexión a Internet para que Maven descargue la dependencia de Gson.
-Estructura del proyecto
-Ejercicio3/
+
+
+#  Estructura del proyecto
+Colecciones/
  ├─ pom.xml
  └─ src/
      └─ main/
@@ -16,6 +20,7 @@ Ejercicio3/
                      └─ json/
                          ├─ Main.java
                          └─ Persona.java
+
 Dependencia principal (pom.xml)
 <dependency>
     <groupId>com.google.code.gson</groupId>
@@ -71,16 +76,19 @@ public class Main {
         }
     }
 }
-Ejemplo de salida
-Ana (20)
-Luis (30)
-Contenido del archivo personas.json
+#  Ejemplo de salida
+Samuel (27)
+Altair (30)
+
+#  Contenido del archivo personas.json
 [
   {"nombre":"Samuel","edad":27},
   {"nombre":"Altair","edad":30}
 ]
-Pasos para ejecutar
-Abrir la carpeta Ejercicio3 en IntelliJ IDEA (File > Open…).
+
+
+#  Pasos para ejecutar
+Abrir la carpeta en IntelliJ IDEA (File > Open…).
 Abrir Main.java y pulsar Run ▶️. Maven descargará automáticamente la dependencia Gson.
 Buenas prácticas y sugerencias
 Usar GsonBuilder().setPrettyPrinting() para generar JSON legible.
